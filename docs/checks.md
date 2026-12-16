@@ -42,11 +42,11 @@ The escape check rejects Android-only `\'` and `%%`, which Compose renders liter
 
 ## Hooks
 
-Enable both hooks with `./scripts/setup-hooks.sh` in each checkout. Python 3 must be on `PATH`.
+Enable the hooks with `./scripts/setup-hooks.sh` in each checkout. Python 3 must be available as `python3`, `python` or `py -3`.
 
-`pre-commit` runs `git diff --cached --check`, then validates staged `shared/src/commonMain/composeResources/values*/strings.xml` files from the index. It rejects malformed XML and Android-only escapes. It never formats, stages or discards work.
+`pre-commit` runs `git diff --cached --check`, then validates staged `shared/src/commonMain/composeResources/values*/strings.xml` files from the index. It rejects malformed XML and Android-only escapes. When Kotlin source files are staged, it runs the corresponding module's `ktlintCheck` task through `./gradlew` for `androidApp`, `shared`, `desktopApp` or `listenTogetherProto`. It never formats, stages or discards work. Kotlin checks require the project's supported Java 25 runtime.
 
-`commit-msg` requires a Conventional Commit subject: `<type>[optional scope][!]: <description>`, with no trailing period. Allowed types are `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore` and `revert`. It also rejects `fixup!`, `squash!`, `amend!` and plain merge or revert subjects.
+There is no `commit-msg` hook; commit subjects are not validated by the local hooks.
 
 ## Packaging failures
 
