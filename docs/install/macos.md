@@ -7,8 +7,8 @@ Choose the ARM64 DMG for Apple Silicon or x64 for Intel from [the download chann
 ## Install and verify
 
 1. [Verify the checksum](README.md#verify-a-download).
-2. Open the DMG and drag Metrolist to Applications.
-3. Eject the image and open Metrolist.
+2. Open the DMG and drag the app to Applications.
+3. Eject the image and open MRX Developer.
 4. If macOS blocks the unsigned app, use its per-app Open Anyway option only after verifying the download. Follow [Apple's instructions](https://support.apple.com/en-us/102445).
 5. Check playback, login and credential restoration after restart.
 
@@ -16,7 +16,7 @@ Packages are unsigned and unnotarized. Do not disable Gatekeeper globally.
 
 ## Homebrew
 
-The [Metrolist tap](https://github.com/MetrolistGroup/homebrew-tap) installs the matching DMG for your Mac and follows stable releases:
+The upstream [Metrolist tap](https://github.com/MetrolistGroup/homebrew-tap) installs the original app for your Mac and follows its stable releases:
 
 ```sh
 brew trust metrolistgroup/tap
@@ -26,11 +26,11 @@ brew install metrolistgroup/tap/metrolist
 
 Homebrew only installs from trusted taps, so `brew trust` is needed once.
 
-The cask installs Metrolist.app. The formula adds a `metrolist` command that launches the installed app. Update the cask with `brew upgrade --cask metrolist`, or the formula with `brew upgrade metrolist`. The first launch still needs Open Anyway as in step 4. `brew uninstall --zap --cask metrolist` also deletes settings, the library database and downloads, so export a backup first.
+The cask installs the upstream `Metrolist.app`. The formula adds a `metrolist` command that launches the installed app. These commands manage upstream Metrolist, not MRX Developer. Update the cask with `brew upgrade --cask metrolist`, or the formula with `brew upgrade metrolist`. The first launch still needs Open Anyway as in step 4. `brew uninstall --zap --cask metrolist` also deletes settings, the library database and downloads, so export a backup first.
 
 ## Nix
 
-The repository flake packages the release DMG for Apple Silicon and Intel Macs:
+The upstream Metrolist flake packages its release DMG for Apple Silicon and Intel Macs:
 
 ```sh
 nix run github:MetrolistGroup/Metrolist

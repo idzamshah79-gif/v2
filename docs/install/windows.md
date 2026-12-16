@@ -8,21 +8,21 @@ Use Windows 10 or later on x64. Choose the stable installer when available, or t
 
 1. [Verify the checksum](README.md#verify-a-download).
 2. Run the installer, or extract the complete portable ZIP to a writable directory. To keep settings, the library and caches in a `.metrolist` folder beside `Metrolist.exe`, create an empty `portable.txt` next to it now, before the first launch. See [portable mode](../desktop.md#portable-mode).
-3. Launch Metrolist and check playback and login.
+3. Launch MRX Developer and check playback and login.
 4. Restart and confirm that saved credentials return.
 
 Keep the extracted runtime and helper files with the executable. A portable ZIP does not register an installed application or Start Menu entry.
 
 ## Scoop
 
-The [Metrolist bucket](https://github.com/MetrolistGroup/scoop-bucket) installs the portable ZIP for x64 or ARM64 and follows stable releases:
+The upstream [Metrolist bucket](https://github.com/MetrolistGroup/scoop-bucket) installs upstream packages for x64 or ARM64 and follows its stable releases:
 
 ```powershell
 scoop bucket add metrolist https://github.com/MetrolistGroup/scoop-bucket
 scoop install metrolist/metrolist
 ```
 
-Scoop adds a Start Menu shortcut. Update with `scoop update metrolist` and remove with `scoop uninstall metrolist`. The in-app updater does not install over a Scoop copy.
+Scoop adds a Start Menu shortcut. Update with `scoop update metrolist` and remove with `scoop uninstall metrolist`. These commands manage upstream Metrolist, not MRX Developer; the in-app updater does not install over a Scoop copy.
 
 ## Update and uninstall
 

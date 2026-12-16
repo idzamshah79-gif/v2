@@ -1,4 +1,4 @@
-name: Build Android
+name: Build MRX Developer APK
 
 on:
   workflow_dispatch:

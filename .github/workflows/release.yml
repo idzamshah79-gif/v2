@@ -305,10 +305,10 @@ jobs:
               "$GITHUB_REPOSITORY" "$APP_VERSION" release-assets/Metrolist.ipa release-assets/metrolist-altstore.json
           fi
           expected=(
-            "release-assets/Metrolist.apk"
+            "release-assets/MRX-Developer.apk"
             # Publish the FOSS APK with a flavor-specific asset name.
-            "release-assets/Metrolist-foss.apk"
-            "release-assets/Metrolist-mapping.txt"
+            "release-assets/MRX-Developer-foss.apk"
+            "release-assets/MRX-Developer-mapping.txt"
             "release-assets/Metrolist.ipa"
             "release-assets/metrolist-altstore.json"
             "release-assets/Metrolist-Desktop-windows.zip"

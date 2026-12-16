@@ -858,9 +858,9 @@ compose.desktop {
                 } else {
                     versionComponents.joinToString(".")
                 }
-            description = "Metrolist"
-            copyright = "© 2026 Metrolist"
-            vendor = "MetrolistGroup"
+            description = "MRX Developer"
+            copyright = "© 2026 Mohd Elfie; based on Metrolist"
+            vendor = "Mohd Elfie"
 
             appResourcesRootDir.set(nativeResourcesDir)
 
@@ -915,7 +915,7 @@ compose.desktop {
                 }
                 iconFile.set(project.file("src/desktopMain/resources/logo.icns"))
                 dmgPackageVersion = packageVersion
-                dockName = "Metrolist"
+                dockName = "MRX Developer"
             }
         }
     }

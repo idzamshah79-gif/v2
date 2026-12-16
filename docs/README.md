@@ -1,4 +1,6 @@
-# Contributing to Metrolist
+# Contributing to MRX Developer
+
+MRX Developer is a GPL-3.0 fork of Metrolist maintained by Mohd Elfie (2026).
 
 To install the app, use the [installation guides](install/README.md): [Android](install/android.md), [iOS](install/ios.md), [Windows](install/windows.md), [macOS](install/macos.md) and [Linux](install/linux.md).
 

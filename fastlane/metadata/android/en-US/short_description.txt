@@ -1,1 +1,1 @@
-A multi-platform Material Design YouTube Music client
+YouTube Music client by Mohd Elfie, based on Metrolist

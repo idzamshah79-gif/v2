@@ -6,7 +6,7 @@ Release AppImages target x64 and ARM64 on glibc-based distributions. The packagi
 
 Choose x64 for `uname -m` output `x86_64`, or ARM64 for `aarch64`. Get the matching package through [the download channels](README.md#get-the-package).
 
-Use X11 or XWayland. Login needs GTK3/WebKitGTK 4.1. Saved credentials need Secret Service, libsecret, `secret-tool` and `dbus-send`. Native audio output uses PipeWire 1.2.7 or newer and does not require the PipeWire ALSA plugin. When PipeWire is unavailable, Metrolist uses Java Sound; PulseAudio playback through that fallback needs your distribution's ALSA integration. See [Linux setup](../desktop.md#linux-login) and [audio setup](../desktop.md#linux-audio-setup). Startup rejects Omarchy when `os-release` identifies it or its `omarchy-version` tool exists in a standard install path or under `OMARCHY_PATH`, and links to [stopomarchy.org](https://stopomarchy.org/). Configuration directories, pacman repository entries and environment paths without the tool do not trigger rejection.
+Use X11 or XWayland. Login needs GTK3/WebKitGTK 4.1. Saved credentials need Secret Service, libsecret, `secret-tool` and `dbus-send`. Native audio output uses PipeWire 1.2.7 or newer and does not require the PipeWire ALSA plugin. When PipeWire is unavailable, MRX Developer uses Java Sound; PulseAudio playback through that fallback needs your distribution's ALSA integration. See [Linux setup](../desktop.md#linux-login) and [audio setup](../desktop.md#linux-audio-setup). Startup rejects Omarchy when `os-release` identifies it or its `omarchy-version` tool exists in a standard install path or under `OMARCHY_PATH`, and links to [stopomarchy.org](https://stopomarchy.org/). Configuration directories, pacman repository entries and environment paths without the tool do not trigger rejection.
 
 ## Install and verify
 
@@ -21,7 +21,7 @@ chmod u+x -- ./Metrolist.AppImage
 
 Substitute the downloaded filename. Check playback, sign-in and retained credentials after restart.
 
-If a tool such as Gear Lever already manages the launcher, Metrolist skips its own app-menu registration when launched with a nonempty `DESKTOPINTEGRATION` setting. To skip registration when launching manually, run:
+If a tool such as Gear Lever already manages the launcher, MRX Developer skips its own app-menu registration when launched with a nonempty `DESKTOPINTEGRATION` setting. To skip registration when launching manually, run:
 
 ```sh
 DESKTOPINTEGRATION=1 ./Metrolist.AppImage
@@ -29,11 +29,11 @@ DESKTOPINTEGRATION=1 ./Metrolist.AppImage
 
 This does not remove launchers already present.
 
-On Arch Linux, install the community-maintained [`metrolist-desktop-bin`](https://aur.archlinux.org/packages/metrolist-desktop-bin) package, which wraps the x86_64 release AppImage, for example with `yay -S metrolist-desktop-bin`. Update it through your AUR helper instead of replacing the AppImage.
+On Arch Linux, the community-maintained [`metrolist-desktop-bin`](https://aur.archlinux.org/packages/metrolist-desktop-bin) package wraps upstream Metrolist's x86_64 release AppImage; install it with `yay -S metrolist-desktop-bin`. Update it through your AUR helper instead of replacing an MRX Developer AppImage.
 
 ## Homebrew
 
-On x86_64 or ARM64 Linux with [Homebrew](https://brew.sh), the [Metrolist tap](https://github.com/MetrolistGroup/homebrew-tap) installs the release AppImage:
+On x86_64 or ARM64 Linux with [Homebrew](https://brew.sh), the upstream [Metrolist tap](https://github.com/MetrolistGroup/homebrew-tap) installs its release AppImage:
 
 ```sh
 brew trust metrolistgroup/tap
@@ -48,7 +48,7 @@ The cask installs the AppImage and its application menu entry. If `~/.local/shar
 
 ## Nix
 
-The repository flake wraps the release AppImage for x86_64 and aarch64 Linux. Run it once, or install it into your profile:
+The upstream Metrolist flake wraps its release AppImage for x86_64 and aarch64 Linux. Run it once, or install it into your profile:
 
 ```sh
 nix run github:MetrolistGroup/Metrolist
@@ -59,7 +59,7 @@ To use it from a NixOS or Home Manager configuration, add `github:MetrolistGroup
 
 ## Flatpak
 
-[flatpark](https://flatpark.org/apps/com.metrolist.desktop/) repackages the release AppImage as the Flatpak `com.metrolist.desktop` for x86_64 and aarch64:
+[flatpark](https://flatpark.org/apps/com.metrolist.desktop/) repackages upstream Metrolist's release AppImage as the Flatpak `com.metrolist.desktop` for x86_64 and aarch64:
 
 ```sh
 flatpak --user remote-add --if-not-exists flatpark https://dl.flatpark.org/flatpark.flatpakrepo
@@ -75,17 +75,17 @@ Back up, quit, then replace the AppImage with a verified download of the same ar
 
 ## Common problems
 
-For silent playback, check that PipeWire is running and the correct output device is selected. If Metrolist fell back to Java Sound, check [ALSA routing](../desktop.md#linux-audio-setup). For blank login, check WebKitGTK and XWayland. For forgotten sign-in, check the unlocked Secret Service collection and [credential recovery](../desktop.md#credentials-and-settings-files). Use the [application log](../desktop.md#logs-and-profiling) to report remaining failures.
+For silent playback, check that PipeWire is running and the correct output device is selected. If MRX Developer fell back to Java Sound, check [ALSA routing](../desktop.md#linux-audio-setup). For blank login, check WebKitGTK and XWayland. For forgotten sign-in, check the unlocked Secret Service collection and [credential recovery](../desktop.md#credentials-and-settings-files). Use the [application log](../desktop.md#logs-and-profiling) to report remaining failures.
 
 ### Storage paths
 
-Metrolist uses the default home directories when `XDG_DATA_HOME`, `XDG_CONFIG_HOME`, `XDG_CACHE_HOME`, or `XDG_STATE_HOME` is unset, empty, or relative. If an older setup stored files under a relative path, set that variable to the absolute path of the existing directory to keep using those files. Metrolist does not move them automatically.
+MRX Developer uses the default home directories when `XDG_DATA_HOME`, `XDG_CONFIG_HOME`, `XDG_CACHE_HOME`, or `XDG_STATE_HOME` is unset, empty, or relative. If an older setup stored files under a relative path, set that variable to the absolute path of the existing directory to keep using those files. MRX Developer does not move them automatically.
 
 ### Sonos and DLNA with firewalld
 
-Metrolist can discover Sonos speakers over mDNS even if the firewall blocks SSDP replies. Other DLNA devices still need SSDP.
+MRX Developer can discover Sonos speakers over mDNS even if the firewall blocks SSDP replies. Other DLNA devices still need SSDP.
 
-Metrolist sends SSDP searches to `239.255.255.250:1900`. Speakers reply from UDP port 1900 to a temporary local UDP port. Allowing only incoming destination port 1900 does not allow these replies. Metrolist serves cast audio on TCP port `57643` for the entire session, including song changes. This applies to Google Cast and FCast too. The app reports an error if it cannot bind this port or if the receiver has not requested the stream after 15 seconds of requested playback. A missing request can indicate a firewall, routing or receiver problem.
+MRX Developer sends SSDP searches to `239.255.255.250:1900`. Speakers reply from UDP port 1900 to a temporary local UDP port. Allowing only incoming destination port 1900 does not allow these replies. MRX Developer serves cast audio on TCP port `57643` for the entire session, including song changes. This applies to Google Cast and FCast too. The app reports an error if it cannot bind this port or if the receiver has not requested the stream after 15 seconds of requested playback. A missing request can indicate a firewall, routing or receiver problem.
 
 Check the Wi-Fi or Ethernet interface's zone with `firewall-cmd --get-active-zones`. For a speaker at `192.168.8.50` in the `public` zone, allow its discovery replies and audio requests:
 

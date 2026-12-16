@@ -1,12 +1,12 @@
 <div style="display: flex; gap: 1rem;">
-  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Metrolist app icon" width="200" height="200" />
+  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="MRX Developer app icon" width="200" height="200" />
   <div>
-      <h1>Metrolist</h1>
-      <h3>A Material Design YouTube Music client for Android, iOS and desktop</h3>
+      <h1>MRX Developer</h1>
+      <h3>Mohd Elfie's (2026) Metrolist-based YouTube Music client for Android, iOS and desktop</h3>
       <div style="display: flex; gap: 1rem;">
-        <a href="https://github.com/MetrolistGroup/Metrolist/releases"><img src="https://img.shields.io/github/v/release/MetrolistGroup/Metrolist?style=for-the-badge&labelColor=0d1117" alt="Latest release" /></a>
-        <a href="https://github.com/MetrolistGroup/Metrolist/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MetrolistGroup/metrolist?style=for-the-badge&labelColor=0d1117" alt="License" /></a>
-        <a href="https://github.com/MetrolistGroup/Metrolist/releases"><img src="https://img.shields.io/github/downloads/MetrolistGroup/Metrolist/total?style=for-the-badge&labelColor=0d1117" alt="Downloads" /></a>
+        <a href="https://github.com/idzamshah79-gif/v2/releases"><img src="https://img.shields.io/github/v/release/idzamshah79-gif/v2?style=for-the-badge&labelColor=0d1117" alt="Latest release" /></a>
+        <a href="https://github.com/idzamshah79-gif/v2/blob/main/LICENSE"><img src="https://img.shields.io/github/license/idzamshah79-gif/v2?style=for-the-badge&labelColor=0d1117" alt="License" /></a>
+        <a href="https://github.com/idzamshah79-gif/v2/releases"><img src="https://img.shields.io/github/downloads/idzamshah79-gif/v2/total?style=for-the-badge&labelColor=0d1117" alt="Downloads" /></a>
       </div>
   </div>
 </div>
@@ -19,16 +19,16 @@
   <a href="https://sentry.io"><img src="assets/sentry-powered.svg" alt="Monitoring powered by Sentry" height="32" /></a>
   <a href="https://app.greptile.com/signup?ref=MTM4MzkwOjA5NzYwNWQ3LTcxMjEtNDFhZS04MzRkLTExOTNiNGYzYWRkYQ=="><img src="assets/greptile-powered.svg" alt="Reviews powered by Greptile" height="32" /></a>
   <br>
-  <a href="https://dsc.gg/metrolist"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" height="32" /></a>
-  <a href="https://t.me/metrolistapp"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="32" /></a>
+  <a href="https://dsc.gg/metrolist"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Upstream Metrolist Discord" height="32" /></a>
+  <a href="https://t.me/metrolistapp"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Upstream Metrolist Telegram" height="32" /></a>
 </div>
 
 <br>
 
 > [!WARNING]
 > <details>
->   <summary>The use of Metrolist to access YouTube Music may violate YouTube's Terms of Service.</summary>
->   <p>You use Metrolist at your own risk. You are solely responsible for any consequences. Metrolist's contributors are not liable for damages, claims or actions against your account. We have received no reports of bans or restrictions for using Metrolist, but that does not guarantee your account's safety.</p>
+>   <summary>The use of MRX Developer, a Metrolist-based fork, to access YouTube Music may violate YouTube's Terms of Service.</summary>
+>   <p>You use MRX Developer at your own risk. You are solely responsible for any consequences. The contributors are not liable for damages, claims or actions against your account. We have received no reports of bans or restrictions for using Metrolist, but that does not guarantee your account's safety.</p>
 > </details>
 >
 > YouTube Music is region-restricted. If the service is unavailable in your region, you need a [VPN or proxy in a supported region](https://one.one.one.one/) to use the app. [Changing your DNS](https://developers.cloudflare.com/1.1.1.1/setup/) can bypass some blocks.
@@ -91,7 +91,7 @@
 - Custom fonts and app icons
 
 > [!TIP]
-> <p>See the <a href="https://metrolist.cc/#faq">FAQ</a> for common questions.</p>
+> <p>See the <a href="https://metrolist.cc/#faq">upstream Metrolist FAQ</a> for common questions.</p>
 
 <br>
 
@@ -104,30 +104,31 @@
 <h3>Android</h3>
 <p><sub>Android 7+ · updates itself from inside the app</sub></p>
 <p>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest/download/Metrolist.apk"><img alt="Download the stable Android APK" src="assets/badges/platform/android-stable.svg"></a>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/download/nightly/Metrolist.apk"><img alt="Download the nightly Android APK" src="assets/badges/platform/android-nightly.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest/download/MRX-Developer.apk"><img alt="Download the stable Android APK" src="assets/badges/platform/android-stable.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/download/nightly/MRX-Developer.apk"><img alt="Download the nightly Android APK" src="assets/badges/platform/android-nightly.svg"></a>
 </p>
 <p>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/MetrolistGroup/Metrolist/"><img alt="Add Metrolist to Obtainium" src="assets/badges/platform/store-obtainium.svg"></a>
-  <a href="https://apt.izzysoft.de/fdroid/index/apk/com.metrolist.music"><img alt="Get Metrolist from IzzyOnDroid" src="assets/badges/platform/store-izzyondroid.svg"></a>
-  <a href="https://www.openapk.net/metrolist/com.metrolist.music/"><img alt="Get Metrolist on OpenAPK" src="assets/badges/platform/store-openapk.svg"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/idzamshah79-gif/v2/"><img alt="Add MRX Developer to Obtainium" src="assets/badges/platform/store-obtainium.svg"></a>
+  <a href="https://apt.izzysoft.de/fdroid/index/apk/com.metrolist.music"><img alt="Upstream Metrolist on IzzyOnDroid" src="assets/badges/platform/store-izzyondroid.svg"></a>
+  <a href="https://www.openapk.net/metrolist/com.metrolist.music/"><img alt="Upstream Metrolist on OpenAPK" src="assets/badges/platform/store-openapk.svg"></a>
 </p>
+<p><sub>The IzzyOnDroid and OpenAPK links are for upstream Metrolist and use a different app ID; they do not update MRX Developer.</sub></p>
 
 <h3>iOS</h3>
 <p><sub>iPhone and iPad · iOS 15+ · sideload with AltStore, SideStore, TrollStore or Sideloadly</sub></p>
 <p>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest/download/Metrolist.ipa"><img alt="Download the iOS IPA" src="assets/badges/platform/ios-ipa.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest/download/Metrolist.ipa"><img alt="Download the iOS IPA" src="assets/badges/platform/ios-ipa.svg"></a>
 </p>
-<p><sub>For updates, add the <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest/download/metrolist-altstore.json">AltStore and SideStore source</a></sub></p>
+<p><sub>For updates, add the <a href="https://github.com/idzamshah79-gif/v2/releases/latest/download/metrolist-altstore.json">AltStore and SideStore source</a></sub></p>
 
 <h3>Windows</h3>
 <p><sub>Windows 10+</sub></p>
 <p>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest"><img alt="Download the Windows x64 installer" src="assets/badges/platform/windows-installer.svg"></a>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest/download/Metrolist-Desktop-windows.zip"><img alt="Download the portable Windows x64 ZIP" src="assets/badges/platform/windows-portable.svg"></a>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest"><img alt="Download the portable Windows ARM64 ZIP" src="assets/badges/platform/windows-arm64.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest"><img alt="Download the Windows x64 installer" src="assets/badges/platform/windows-installer.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest/download/Metrolist-Desktop-windows.zip"><img alt="Download the portable Windows x64 ZIP" src="assets/badges/platform/windows-portable.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest"><img alt="Download the portable Windows ARM64 ZIP" src="assets/badges/platform/windows-arm64.svg"></a>
 </p>
-<p><b>Scoop</b></p>
+<p><b>Scoop</b> <sub>upstream Metrolist package</sub></p>
 
 ```powershell
 scoop bucket add metrolist https://github.com/MetrolistGroup/scoop-bucket
@@ -137,10 +138,10 @@ scoop install metrolist/metrolist
 <h3>macOS</h3>
 <p><sub>macOS 15+ · unsigned, so you need to trust it on first launch</sub></p>
 <p>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest"><img alt="Download the macOS DMG for Apple silicon" src="assets/badges/platform/macos-apple-silicon.svg"></a>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest"><img alt="Download the macOS DMG for Intel" src="assets/badges/platform/macos-intel.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest"><img alt="Download the macOS DMG for Apple silicon" src="assets/badges/platform/macos-apple-silicon.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest"><img alt="Download the macOS DMG for Intel" src="assets/badges/platform/macos-intel.svg"></a>
 </p>
-<p><b>Homebrew</b></p>
+<p><b>Homebrew</b> <sub>upstream Metrolist packages</sub></p>
 
 ```sh
 brew trust metrolistgroup/tap
@@ -151,21 +152,21 @@ brew install metrolistgroup/tap/metrolist
 <h3>Linux</h3>
 <p><sub>glibc · x86_64 and ARM64</sub></p>
 <p>
-  <a href="https://github.com/MetrolistGroup/Metrolist/releases/latest"><img alt="Download the Linux AppImage" src="assets/badges/platform/linux-appimage.svg"></a>
+  <a href="https://github.com/idzamshah79-gif/v2/releases/latest"><img alt="Download the Linux AppImage" src="assets/badges/platform/linux-appimage.svg"></a>
 </p>
-<p><b>Flatpak</b> <sub>from <a href="https://flatpark.org/apps/com.metrolist.desktop/">flatpark</a></sub></p>
+<p><b>Flatpak</b> <sub>upstream Metrolist package from <a href="https://flatpark.org/apps/com.metrolist.desktop/">flatpark</a></sub></p>
 
 ```sh
 flatpak install https://dl.flatpark.org/com.metrolist.desktop.flatpakref
 ```
 
-<p><b>Arch Linux</b> <sub>community <a href="https://aur.archlinux.org/packages/metrolist-desktop-bin">AUR package</a>, x86_64 only</sub></p>
+<p><b>Arch Linux</b> <sub>upstream community <a href="https://aur.archlinux.org/packages/metrolist-desktop-bin">AUR package</a>, x86_64 only</sub></p>
 
 ```sh
 yay -S metrolist-desktop-bin
 ```
 
-<p><b>Nix</b></p>
+<p><b>Nix</b> <sub>upstream Metrolist package</sub></p>
 
 ```sh
 nix profile install github:MetrolistGroup/Metrolist
@@ -185,9 +186,9 @@ brew install metrolistgroup/tap/metrolist
 
 <div align="center">
 
-<h1><a id="support-the-project"></a>Support the project</h1>
+<h1><a id="support-the-project"></a>Support upstream Metrolist</h1>
 
-Metrolist is free and open-source. Donations support its development.
+MRX Developer is a GPL-3.0 fork of Metrolist maintained by Mohd Elfie (2026). The upstream creators and contributors retain their original attribution.
 
 <p>
   <a href="https://github.com/sponsors/nyxiereal"><img src="https://img.shields.io/badge/Sponsor-nyxiereal-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor nyxiereal" /></a>
@@ -213,7 +214,7 @@ Metrolist is free and open-source. Donations support its development.
 
 <h1>Special thanks</h1>
 
-Metrolist uses these projects and services.
+MRX Developer builds on the Metrolist project and uses these projects and services.
 
 <table>
   <thead>
@@ -259,7 +260,7 @@ Metrolist uses these projects and services.
 
 [![Translation status](https://img.shields.io/weblate/progress/metrolist?style=for-the-badge&labelColor=0d1117)](https://hosted.weblate.org/engage/metrolist/)
 
-<p>We use Weblate to translate Metrolist. <a href="https://hosted.weblate.org/projects/Metrolist/">Contribute a translation</a>.</p>
+<p>Translations are maintained by the upstream Metrolist project on Weblate. <a href="https://hosted.weblate.org/projects/Metrolist/">View its translation project</a>.</p>
 
 <a href="https://hosted.weblate.org/projects/Metrolist/">
   <img src="https://hosted.weblate.org/widget/Metrolist/horizontal-auto.svg" alt="Translation status" />
@@ -288,7 +289,7 @@ Metrolist uses these projects and services.
 
 <div align="center">
 
-**Developed by [the Metrolist development team](https://github.com/MetrolistGroup)**
+**MRX Developer by Mohd Elfie (2026), based on [Metrolist](https://github.com/MetrolistGroup/Metrolist)**
 
 **This project stands with Palestine 🇵🇸**
 

@@ -48,6 +48,7 @@ import com.metrolist.shared.generated.resources.credits_license_desc
 import com.metrolist.shared.generated.resources.credits_license_name
 import com.metrolist.shared.generated.resources.credits_lyrics_ui_services
 import com.metrolist.shared.generated.resources.credits_macos_developer
+import com.metrolist.shared.generated.resources.credits_mrx_developer
 import com.metrolist.shared.generated.resources.credits_multiplatform_developer
 import com.metrolist.shared.generated.resources.credits_wearos_designer
 import com.metrolist.shared.generated.resources.credits_windows_developer
@@ -78,6 +79,7 @@ fun rememberAboutScreenText(): AboutScreenText =
         desktopDevelopmentRole = sharedStringResource(Res.string.credits_desktop_developer),
         multiplatformDevelopmentRole = sharedStringResource(Res.string.credits_multiplatform_developer),
         macosDevelopmentRole = sharedStringResource(Res.string.credits_macos_developer),
+        mrxDeveloperRole = sharedStringResource(Res.string.credits_mrx_developer),
         windowsDevelopmentRole = sharedStringResource(Res.string.credits_windows_developer),
         lyricsUiServicesRole = sharedStringResource(Res.string.credits_lyrics_ui_services),
         androidDesignerRole = sharedStringResource(Res.string.credits_android_designer),
@@ -98,6 +100,7 @@ enum class AboutContributorRole {
     DESKTOP_DEVELOPMENT,
     MULTIPLATFORM_DEVELOPMENT,
     MACOS_DEVELOPMENT,
+    MRX_DEVELOPER,
     WINDOWS_DEVELOPMENT,
     LYRICS_UI_SERVICES,
     ANDROID_DESIGNER,
@@ -221,6 +224,12 @@ object AboutContributors {
                 githubHandle = "Tryflle",
                 avatarShape = AboutAvatarShape.BURST,
             ),
+            AboutContributor(
+                name = "Mohd Elfie (2026)",
+                role = AboutContributorRole.MRX_DEVELOPER,
+                githubHandle = "idzamshah79-gif",
+                avatarShape = AboutAvatarShape.COOKIE_4_SIDED,
+            ),
         ).sortedBy { it.name.lowercase() }
 
     val all: List<AboutContributor> = listOf(lead) + leads + collaborators
@@ -242,11 +251,11 @@ val aboutCommunityLinks: List<AboutCommunityLink> =
     listOf(
         AboutCommunityLink(AboutCommunityLinkKind.DISCORD, "https://discord.com/invite/zrdbeRG2Mt"),
         AboutCommunityLink(AboutCommunityLinkKind.TELEGRAM, "https://t.me/metrolistapp"),
-        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/MetrolistGroup/Metrolist"),
+        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/idzamshah79-gif/v2"),
     )
 
 val aboutLicenseLink: AboutCommunityLink =
-    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/MetrolistGroup/Metrolist/blob/main/LICENSE")
+    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/idzamshah79-gif/v2/blob/main/LICENSE")
 
 data class AboutScreenText(
     val title: String,
@@ -261,6 +270,7 @@ data class AboutScreenText(
     val desktopDevelopmentRole: String,
     val multiplatformDevelopmentRole: String,
     val macosDevelopmentRole: String,
+    val mrxDeveloperRole: String,
     val windowsDevelopmentRole: String,
     val lyricsUiServicesRole: String,
     val androidDesignerRole: String,
@@ -281,6 +291,7 @@ data class AboutScreenText(
             AboutContributorRole.DESKTOP_DEVELOPMENT -> desktopDevelopmentRole
             AboutContributorRole.MULTIPLATFORM_DEVELOPMENT -> multiplatformDevelopmentRole
             AboutContributorRole.MACOS_DEVELOPMENT -> macosDevelopmentRole
+            AboutContributorRole.MRX_DEVELOPER -> mrxDeveloperRole
             AboutContributorRole.WINDOWS_DEVELOPMENT -> windowsDevelopmentRole
             AboutContributorRole.LYRICS_UI_SERVICES -> lyricsUiServicesRole
             AboutContributorRole.ANDROID_DESIGNER -> androidDesignerRole
@@ -338,6 +349,7 @@ fun AuthorInfoSheet(
             AboutContributorRole.DESKTOP_DEVELOPMENT -> sharedStringResource(Res.string.credits_desktop_developer)
             AboutContributorRole.MULTIPLATFORM_DEVELOPMENT -> sharedStringResource(Res.string.credits_multiplatform_developer)
             AboutContributorRole.MACOS_DEVELOPMENT -> sharedStringResource(Res.string.credits_macos_developer)
+            AboutContributorRole.MRX_DEVELOPER -> sharedStringResource(Res.string.credits_mrx_developer)
             AboutContributorRole.WINDOWS_DEVELOPMENT -> sharedStringResource(Res.string.credits_windows_developer)
             AboutContributorRole.LYRICS_UI_SERVICES -> sharedStringResource(Res.string.credits_lyrics_ui_services)
             AboutContributorRole.ANDROID_DESIGNER -> sharedStringResource(Res.string.credits_android_designer)

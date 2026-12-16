@@ -1,3 +1,5 @@
+- MRX Developer is a GPL-3.0 fork of Metrolist, maintained by Mohd Elfie (2026).
+
 - Blazingly fast interruption-free YouTube Music playback
 - YouTube Music login support, logged-out users can also enjoy the app
 - Material 3 Expressive design
