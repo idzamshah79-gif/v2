@@ -8,6 +8,11 @@ on:
         required: false
         default: false
         type: boolean
+      runner:
+        description: Runner label override
+        required: false
+        default: ''
+        type: string
       run-verification:
         description: Run tests and launch checks, disabled only after the release gate succeeds
         required: false
@@ -83,7 +88,7 @@ on:
 jobs:
   build:
     name: APK
-    runs-on: ${{ inputs.flex-scheduling && 'blacksmith-8vcpu-ubuntu-2604;scheduling=flex' || 'blacksmith-8vcpu-ubuntu-2604' }}
+    runs-on: ${{ inputs.runner || (inputs.flex-scheduling && 'blacksmith-8vcpu-ubuntu-2604;scheduling=flex' || 'blacksmith-8vcpu-ubuntu-2604') }}
     timeout-minutes: 20
     steps:
       - name: Check out repository
